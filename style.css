@@ -1,1 +1,162 @@
-css
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #191919;
+    padding: 20px;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #E6E8E6  ;
+    padding: 20px 40px;
+    margin-bottom: 20px;
+    border: 1px solid #E6E8E6;
+}
+
+.logo {
+    width: auto;
+    height: 100px;
+    position: relative;
+    bottom: 50px;
+    right: 50px;
+    display: block;
+    
+}
+
+
+
+.nav-menu a {
+    font-size: 22px;
+    text-decoration: none;
+    color: #191919;
+    margin-left: 100px;
+    font-weight:bold;
+    position: relative;
+    right: 100px;
+
+}
+
+.nav-menu a:hover {
+    color: #666;
+}
+
+
+.attēls {
+    background-image: url(https://allsport.mu/cdn/shop/collections/adidas_logo_1200x1200.png?v=1639137824);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.teksts {
+    display: flex;
+    color: white;
+    padding: 40px;
+    flex-direction: column;
+    border-radius: 10px;
+    position: relative;
+    top: 130px;
+    
+}
+
+.poga {
+    display: flex;
+    justify-content: center;
+    background-color: #E6E8E6;
+    color: #191919;
+    padding: 1px 1px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 1px;
+}
+
+
+.products-section {
+    background-color: #E6E8E6;
+    padding: 30px;
+    border: 1px solid #E6E8E6;
+    margin-bottom: 20px;
+}
+
+.products-section h2 {
+    color: #555;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    text-align: center;
+}
+
+.product-card img {
+    width: 50%;
+    height: auto;
+    background-color: #E6E8E6; 
+    margin-bottom: 10px;
+}
+
+.product-card h3 {
+    font-size: 1rem;
+    font-weight: normal;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+
+.old-price {
+    text-decoration: line-through;
+    color: #888;
+    margin-right: 5px;
+}
+
+.new-price {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #222;
+}
+
+
+.contact-info {
+    background-color: #fff;
+    padding: 20px 30px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 5px;
+}
+
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #e6e6e6;
+    padding: 20px 40px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
